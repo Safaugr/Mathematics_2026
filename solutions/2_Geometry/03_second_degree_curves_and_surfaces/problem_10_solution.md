@@ -64,25 +64,9 @@ producing a bowl-shaped surface.
 
 #### Qualitative sketch
 
-A schematic view of the upward-opening bowl is:
+![Three-dimensional elliptic paraboloid](images/exercise_10_bowl.png)
 
-```text
-                  z
-                  ^
-           .------|------.
-         .'       |       '.
-          \       |       /
-           \      |      /
-            \     |     /
-             \    |    /
-               \  |  /
-                 \O/
-                /   \
-               y     x
-```
-
-The curved rim represents one positive-height circular section.
-The origin is the lowest point. The sketch is not to scale.
+The three-dimensional graph shows the upward-opening bowl. The dark circular curves are horizontal sections at positive heights.
 
 ### 2. Surface z=x^2-y^2
 
@@ -152,28 +136,11 @@ $$
 
 in the plane z=0.
 
-#### Qualitative sketch using the two central profiles
+#### Three-dimensional sketch and central profiles
 
-The saddle is formed by combining these opposite curvatures:
+![Three-dimensional saddle surface with central sections](images/exercise_10_saddle.png)
 
-```text
-       Section y=0                 Section x=0
-
-              z                           z
-              ^                           ^
-      *       |       *                   O
-        *     |     *                 *   |   *
-          *   |   *                 *     |     *
-            * | *                 *       |       *
-              O
-    ----------+----------> x    ----------+----------> y
-
-       Opens upward                 Opens downward
-```
-
-These are sections of one surface in perpendicular vertical planes.
-Together they show the saddle shape: rising in the x-direction
-and falling in the y-direction.
+The three-dimensional saddle rises along the x-direction and falls along the y-direction. The highlighted central sections show the opposite parabolic curvatures on the same surface.
 
 ### 3. Comparison
 

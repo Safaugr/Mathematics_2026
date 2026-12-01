@@ -76,25 +76,9 @@ They are reflections of each other across the x-axis.
 
 ### 4. Sketch
 
-The following sketch is schematic and not drawn to scale:
+![Coordinate plot for Exercise 4](images/exercise_04_parabola.png)
 
-```text
-       y
-       ^
-       |                  * P=(3,6)
-       |           *
-       |      *
-       |  *
-       O--------------------------------> x
-       |  *
-       |      *
-       |           *
-       |                  * Q=(3,-6)
-```
-
-The vertex O is (0,0).
-The two branches join there, open to the right,
-and are symmetric about the x-axis.
+The equal-scale plot marks the vertex and the two points (3,6) and (3,-6).
 
 ### 5. Verification
 

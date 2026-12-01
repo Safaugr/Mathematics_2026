@@ -87,23 +87,9 @@ Their square roots give the corresponding semiaxis lengths.
 
 ### 5. Sketch
 
-The following sketch is schematic and not drawn to scale:
+![Coordinate plot for Exercise 3](images/exercise_03_ellipse.png)
 
-```text
-                      y
-                      ^
-                   (0,3)
-                .-----*-----.
-            .-'       |       '-.
-   (-5,0)  *----------O----------*  (5,0) ---> x
-            '-.       |       .-'
-                '-----*-----'
-                   (0,-3)
-```
-
-The curve is symmetric about both coordinate axes.
-It extends five units horizontally and three units vertically
-from the origin.
+The equal-scale plot marks all four axis intercepts and shows the longer horizontal axis.
 
 ### 6. Verification
 

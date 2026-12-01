@@ -76,17 +76,9 @@ This is an ellipse with:
 Its major axis is horizontal and has length 6.
 Its minor axis has length 4.
 
-A schematic sketch, not drawn to scale, is:
+An equal-scale coordinate plot is:
 
-```text
-                    (1,0)
-                 .----*----.
-             .-'      |      '-.
-  (-2,-2)   *---------C---------*   (4,-2)
-             '-.      |      .-'
-                 '----*----'
-                    (1,-4)
-```
+![Shifted ellipse with center and endpoints](images/exercise_15_ellipse.png)
 
 ### 3. Horizontal sections of the second surface
 
@@ -154,34 +146,13 @@ in the y-direction is twice that in the x-direction.
 
 ### 6. Identify and sketch the second surface
 
-The horizontal sections are ellipses that shrink
-to one point at z=0. The central vertical sections
-are pairs of intersecting straight lines.
+The horizontal sections are ellipses that shrink to one point at z=0. The central vertical sections are pairs of intersecting straight lines.
 
-Therefore, the surface is an elliptic double cone,
-with vertex (0,0,0) and axis along z.
+Therefore, the surface is an elliptic double cone, with vertex (0,0,0) and axis along z.
 
-The profiles below are schematic:
+![Three-dimensional elliptic double cone with horizontal ellipses](images/exercise_15_elliptic_cone.png)
 
-```text
-    Profile in y=0                 Profile in x=0
-
-           z                             z
-           ^                             ^
-       \   |   /                  \      |      /
-        \  |  /                     \    |    /
-         \ | /                        \  |  /
----------- O ----------> x   ---------- O ----------> y
-         / | \                        /  |  \
-        /  |  \                     /    |    \
-       /   |   \                  /      |      \
-
-        z = ±2x                       z = ±y
-```
-
-The cone is narrower in the x-direction.
-Unlike a circular cone, its horizontal sections
-have unequal semiaxes.
+The highlighted sections at z=2 and z=-2 have semiaxes 1 along x and 2 along y. The three-dimensional graph uses the same numerical coordinate limits on all axes, making the narrower x-direction visible.
 
 ### 7. Verification
 

@@ -88,50 +88,9 @@ Its two vertices are (0,0,1) and (0,0,-1).
 
 ### 4. Qualitative sketches
 
-The following sketches show vertical profiles in the plane y=0.
-Rotating each profile around the z-axis produces
-the corresponding surface. They are schematic, not to scale.
+![One-sheet and two-sheet hyperboloids in three dimensions](images/exercise_11_hyperboloids.png)
 
-First surface: one connected sheet with a waist.
-
-```text
-                  z
-                  ^
-      *           |           *
-         *        |        *
-           *      |      *
-            *     |     *
--------------*----O----*------------> x
-            *     |     *
-           *      |      *
-         *        |        *
-      *           |           *
-```
-
-At z=0, the profile meets the x-axis at x=-1 and x=1.
-Rotation gives the waist circle of radius 1.
-
-Second surface: two separate sheets.
-
-```text
-                  z
-                  ^
-       *          |          *
-          *       |       *
-             *    |    *
-                * | *
-                  *  z=1
-                  |
-------------------O----------------> x
-                  |
-                  *  z=-1
-                * | *
-             *    |    *
-          *       |       *
-       *          |          *
-```
-
-The gap between z=-1 and z=1 contains no surface points.
+The left graph is connected and has a waist circle of radius 1 at z=0. The right graph has two separate sheets with vertices at z=1 and z=-1 and no points between them. Both panels use the same coordinate limits.
 
 ### 5. Verification
 

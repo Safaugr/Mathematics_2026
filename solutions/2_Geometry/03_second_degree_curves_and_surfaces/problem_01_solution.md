@@ -26,7 +26,7 @@ let you recognize the type of curve.
 
 ## Solution
 
-The sketches below are schematic and not drawn to scale.
+The coordinate plots below use equal scales on both axes.
 
 ### 1. Circle
 
@@ -45,17 +45,9 @@ and the squared radius is 9. Therefore:
 - Radius: 3.
 - Axis intercepts: (3,0), (-3,0), (0,3), and (0,-3).
 
-A schematic sketch is:
+Coordinate plot:
 
-```text
-             y
-             ^
-          .--*--.
-        .'   |   '.
-       *-----O-----*----> x
-        '.   |   .'
-          '--*--'
-```
+![Circle with coordinate axes](images/exercise_01_circle.png)
 
 The four marked points are the axis intercepts.
 The curve is symmetric about both coordinate axes.
@@ -89,15 +81,7 @@ Therefore:
 The ellipse is wider horizontally because 16 is
 the larger denominator.
 
-```text
-                 y
-                 ^
-            .----*----.
-         .'      |      '.
-        *--------O--------*----> x
-         '.      |      .'
-            '----*----'
-```
+![Ellipse with coordinate axes](images/exercise_01_ellipse.png)
 
 The marked points are the four axis intercepts.
 
@@ -130,17 +114,7 @@ give the same x-coordinate.
 
 For example, (2,4) and (2,-4) lie on the curve.
 
-```text
-       y
-       ^
-       |               *
-       |      *
-       | *
-       O--------------------> x
-       | *
-       |      *
-       |               *
-```
+![Parabola with coordinate axes](images/exercise_01_parabola.png)
 
 The two branches meet at the vertex and are symmetric
 about the x-axis.
@@ -180,17 +154,7 @@ $$
 
 A schematic sketch of the branches is:
 
-```text
-             y
-             ^
-   *         |         *
-     *       |       *
-       *     |     *
-        *----O----*----------> x
-       *     |     *
-     *       |       *
-   *         |         *
-```
+![Hyperbola with coordinate axes](images/exercise_01_hyperbola.png)
 
 The points closest to the origin are the vertices
 (-3,0) and (3,0). Far from the center, the branches

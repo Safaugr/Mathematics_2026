@@ -108,27 +108,9 @@ The lower branch behaves symmetrically.
 
 ### 5. Sketch
 
-The following sketch is schematic and not drawn to scale.
-Stars indicate the branches; the diagonal lines
-indicate the asymptotes.
+![Coordinate plot for Exercise 5](images/exercise_05_hyperbola.png)
 
-```text
-                  y
-                  ^
- *     \          |          /     *
-    *     \       |       /     *
-       *     \    |    /     *
-         *      \ | /      *
-----------V-------O-------V----------> x
-         *      / | \      *
-       *     /    |    \     *
-    *     /       |       \     *
- *     /          |          \     *
-```
-
-The vertices V are (-4,0) and (4,0).
-The branches are symmetric about both coordinate axes
-and approach the asymptotes away from the center.
+The equal-scale plot shows both branches, their vertices, and the two dashed asymptotes.
 
 ### 6. Verification
 

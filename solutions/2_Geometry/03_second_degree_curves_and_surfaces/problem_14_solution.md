@@ -131,29 +131,9 @@ $$
 
 ### 3. Qualitative sketches
 
-The sketches show profiles in the plane y=0.
-Rotating each profile around the z-axis produces
-the corresponding surface.
+![Three-dimensional double cone and circular cylinder](images/exercise_14_cone_cylinder.png)
 
-```text
-          Double cone                  Cylinder
-
-               z                           z
-               ^                           ^
-      \        |        /           |      |      |
-        \      |      /             |      |      |
-          \    |    /               |      |      |
-            \  |  /                |      |      |
--------------- O ------------> x --|------O------|----> x
-            /  |  \                |      |      |
-          /    |    \               |      |      |
-        /      |      \             |      |      |
-      /        |        \           |      |      |
-```
-
-The cone narrows to a vertex and widens in both z-directions.
-The cylinder has the same width at every height.
-The sketches are schematic and not drawn to scale.
+The cone narrows to a vertex and widens in both z-directions. The cylinder retains radius 2 at every height. Both panels use the same coordinate limits.
 
 ### 4. Explain the difference in radius
 
