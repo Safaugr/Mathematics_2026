@@ -1,15 +1,72 @@
+# Exercise 5. Angle Between Vectors
+
 ## Question
 
-For $u=(1,1,0)$ and $v=(1,0,1)$, predict the angle type from the dot product, compute the angle, and compare.
+Given u=(1,1,0) and v=(1,0,1):
+
+1. Use the sign of the dot product to predict the type of angle.
+2. Compute the angle.
+3. Compare the result with the prediction.
 
 ## Solution
 
-Since
+### 1. Predict the type of angle
 
-$$u\cdot v=1>0,$$
+Compute the dot product:
 
-the angle should be acute. Both norms equal $\sqrt2$, so
+$$
+u\cdot v
+=1\cdot1+1\cdot0+0\cdot1
+=1.
+$$
 
-$$\cos\theta=\frac{u\cdot v}{\|u\|\|v\|}=\frac{1}{2}.$$
+For nonzero vectors, a positive dot product means
+the angle between them is acute.
 
-Therefore $\theta=\arccos(1/2)=\pi/3=60^\circ$. This is acute, agreeing with the qualitative prediction.
+Therefore, we predict an angle smaller than 90 degrees.
+
+### 2. Compute the angle
+
+The vector lengths are
+
+$$
+\|u\|=\sqrt{1^2+1^2+0^2}=\sqrt2,
+$$
+
+$$
+\|v\|=\sqrt{1^2+0^2+1^2}=\sqrt2.
+$$
+
+Use the dot-product formula:
+
+$$
+\cos\theta
+=\frac{u\cdot v}{\|u\|\|v\|}
+=\frac{1}{\sqrt2\sqrt2}
+=\frac12.
+$$
+
+The angle between two nonzero vectors lies between
+0 and 180 degrees. Hence,
+
+$$
+\theta=\frac{\pi}{3}=60^\circ.
+$$
+
+### 3. Compare with the prediction
+
+The calculated angle is 60 degrees, which is acute.
+This agrees with the prediction from the positive dot product.
+
+### 4. Verification
+
+Substituting the angle into the dot-product identity gives
+
+$$
+\|u\|\|v\|\cos60^\circ
+=\sqrt2\sqrt2\cdot\frac12
+=1
+=u\cdot v.
+$$
+
+This confirms the result.
