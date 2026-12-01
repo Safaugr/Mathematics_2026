@@ -1,19 +1,72 @@
+# Exercise 4. Dot Product and Perpendicularity
+
 ## Question
 
-For $u=(1,2,-1)$ and $v=(2,-1,3)$, test perpendicularity. Find $a$ such that $w=(2,-1,a)$ is perpendicular to $u$ and check it.
+For u=(1,2,-1) and v=(2,-1,3), compute the dot product
+and determine whether the vectors are perpendicular.
+
+Then find a so that w=(2,-1,a) is perpendicular to u,
+and check the result.
 
 ## Solution
 
-The dot product is
+### 1. Compute the dot product
 
-$$u\cdot v=1\cdot2+2(-1)+(-1)3=-3.$$
+Multiply corresponding coordinates and add:
 
-It is nonzero, so $u$ and $v$ are not perpendicular. For $w$ we require
+$$
+u\cdot v
+=1\cdot2+2(-1)+(-1)\cdot3
+=2-2-3
+=-3.
+$$
 
-$$u\cdot w=1\cdot2+2(-1)+(-1)a=-a=0,$$
+Two nonzero vectors are perpendicular exactly when
+their dot product is zero.
 
-which gives $a=0$. With $w=(2,-1,0)$, the check is
+Since the dot product is -3, u and v are not perpendicular.
 
-$$u\cdot w=2-2+0=0,$$
+### 2. Find the parameter a
 
-so the constructed vector is perpendicular to $u$.
+For w to be perpendicular to u, require
+
+$$
+u\cdot w=0.
+$$
+
+Using the given coordinates,
+
+$$
+u\cdot w
+=1\cdot2+2(-1)+(-1)a
+=2-2-a
+=-a.
+$$
+
+Therefore,
+
+$$
+-a=0,
+\qquad
+a=0.
+$$
+
+The required vector is
+
+$$
+w=(2,-1,0).
+$$
+
+### 3. Verification
+
+Substituting a=0 gives
+
+$$
+u\cdot w
+=1\cdot2+2(-1)+(-1)\cdot0
+=2-2+0
+=0.
+$$
+
+Both vectors are nonzero, so the zero dot product
+confirms that u and w are perpendicular.
