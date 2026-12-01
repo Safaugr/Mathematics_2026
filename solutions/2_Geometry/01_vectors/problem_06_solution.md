@@ -1,19 +1,85 @@
+# Exercise 6. Projection and Perpendicular Component
+
 ## Question
 
-Project $u=(4,2)$ onto $v=(1,1)$, compute the residual $r$, verify $r\cdot v=0$, and explain the result geometrically.
+Find the projection of u=(4,2) onto the direction v=(1,1).
+
+Then compute
+
+$$
+r=u-\mathrm{proj}_v\,u
+$$
+
+and verify that
+
+$$
+r\cdot v=0.
+$$
+
+Explain this result geometrically.
 
 ## Solution
 
-Using the projection formula,
+### 1. Compute the projection
 
-$$\operatorname{proj}_v u=\frac{u\cdot v}{v\cdot v}v=\frac{6}{2}(1,1)=(3,3).$$
+For a nonzero vector v, the vector projection is
 
-Thus
+$$
+\mathrm{proj}_v\,u
+=\frac{u\cdot v}{v\cdot v}v.
+$$
 
-$$r=u-\operatorname{proj}_v u=(4,2)-(3,3)=(1,-1),$$
+Here,
 
-and the requested calculation is
+$$
+u\cdot v=4\cdot1+2\cdot1=6,
+$$
 
-$$r\cdot v=(1,-1)\cdot(1,1)=1-1=0.$$
+$$
+v\cdot v=1^2+1^2=2.
+$$
 
-The projection $(3,3)$ is parallel to $v$, so it is the component of $u$ in the projection direction. Subtracting this parallel component leaves the perpendicular component $r$. The zero dot product verifies geometrically that $r$ is perpendicular to the direction $v$.
+Therefore,
+
+$$
+\mathrm{proj}_v\,u
+=\frac62(1,1)
+=3(1,1)
+=(3,3).
+$$
+
+### 2. Compute the remaining component
+
+Subtract the projection from u:
+
+$$
+r=(4,2)-(3,3)=(1,-1).
+$$
+
+### 3. Verify perpendicularity
+
+$$
+r\cdot v
+=1\cdot1+(-1)\cdot1
+=0.
+$$
+
+Thus, r is perpendicular to v.
+
+The components also reconstruct the original vector:
+
+$$
+(3,3)+(1,-1)=(4,2)=u.
+$$
+
+### 4. Geometric interpretation
+
+The projection (3,3) is the component of u parallel to v.
+The remaining component (1,-1) is perpendicular to v.
+
+Therefore, the calculation decomposes u into
+a parallel component and a perpendicular component.
+
+If u and v start at the origin, the projection is
+the point on the line in direction v reached by
+dropping a perpendicular from the endpoint of u.
